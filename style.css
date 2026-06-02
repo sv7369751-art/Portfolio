@@ -10,11 +10,15 @@
 }
 body{
   width:100%;
-}
+  }
 html{
   scroll-behavior:smooth;
 }
-
+#page{
+  max-width:700px;
+  margin:2px auto;
+  
+}
 nav{
   background-color:black;
   color:white;
@@ -146,7 +150,10 @@ span{
   padding :5px 10px;
   margin-top:5px;
   border-top :2px solid #34eb61;
+
+  min-width:calc(100vh-158px);
 }
 #footer a{padding:0 10px;
   font-size:40px;
 }
+
